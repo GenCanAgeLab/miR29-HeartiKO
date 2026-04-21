@@ -1,0 +1,21 @@
+Image	Object ID	Object type	Name	Classification	Parent	ROI	Centroid X µm	Centroid Y µm	Area µm^2	Perimeter µm	Collagen detection: Positive area µm^2
+DRV_26-7_CORAZÓN_TM_797 CRE.ndpi	5e3d8ef4-b6cd-49b3-a495-0e79d98032df	Annotation		Region*	Root object (Image)	Geometry	27495.7	4777.9	18548915.9	505495.9	4863455.5
+DRV_26-7_CORAZÓN_TM_797 CRE.ndpi	610df86c-8bc1-490d-a871-c0b78eca1dfb	Annotation		Region*	Root object (Image)	Geometry	28396.2	12384.6	20021493.4	658894.5	3963746.5
+DRV_26-7_CORAZÓN_TM_798 WT.ndpi	3b55f57a-4290-4439-b318-d981b418250d	Annotation		Region*	Root object (Image)	Geometry	26409.7	4338.2	12709143.7	331644.2	2875323.5
+DRV_26-7_CORAZÓN_TM_798 WT.ndpi	6c69f5e2-d41b-474d-96e9-428bfedeab65	Annotation		Region*	Root object (Image)	Geometry	26079.4	10923.9	14067015.9	369764.6	2790879.5
+DRV_26-7_CORAZÓN_TM_799 WT.ndpi	67151618-7e7b-448d-af84-9220d36819c3	Annotation		Region*	Root object (Image)	Geometry	19536.6	4538.6	13271055.3	648174.2	1512651.625
+DRV_26-7_CORAZÓN_TM_799 WT.ndpi	fbe0642a-baca-4f09-a342-2a0d9e6b5019	Annotation		Region*	Root object (Image)	Geometry	19766.3	10961.7	15906860.4	769229.8	1881471
+DRV_26-7_CORAZÓN_TM_800 CRE.ndpi	f961d919-0807-4d81-bc99-a890e798b662	Annotation		Region*	Root object (Image)	Geometry	4936.4	4378.8	16608078.6	358374.3	3716287.5
+DRV_26-7_CORAZÓN_TM_800 CRE.ndpi	17b3e8de-469b-42b3-9b89-8de30e859d2b	Annotation		Region*	Root object (Image)	Geometry	5121.9	10551.4	17045125.2	373509.7	4100911.5
+DRV_26-7_CORAZÓN_TM_801 WT.ndpi	86b36dd4-797a-4c0c-9097-4cb85311860e	Annotation		Region*	Root object (Image)	Geometry	24011.1	4181.5	13710464.6	375357.5	1572641.75
+DRV_26-7_CORAZÓN_TM_801 WT.ndpi	6a55be58-53aa-4d17-ac96-4dc7858a082c	Annotation		Region*	Root object (Image)	Geometry	23780.3	10094.1	15833519.5	430087.3	2247388.75
+DRV_26-7_CORAZÓN_TM_807 CRE.ndpi	cff18d9a-9205-427c-b6e1-1d3d93a179fb	Annotation		Region*	Root object (Image)	Geometry	25289.7	4559.1	20535127.3	883941.3	6347152
+DRV_26-7_CORAZÓN_TM_807 CRE.ndpi	db59b749-8a7d-49b2-b697-b12f4295d7f2	Annotation		Region*	Root object (Image)	Geometry	31811.7	5308.3	20478611.4	909930.5	6262737
+DRV_26-7_CORAZÓN_TM_808 CRE.ndpi	51c56c63-ef48-47a1-b472-b8a3b2d7d665	Annotation		Region*	Root object (Image)	Geometry	17867.2	3668.3	14543271.7	903119.1	2840728.25
+DRV_26-7_CORAZÓN_TM_808 CRE.ndpi	e2d5fb9c-90f8-4e94-96b1-c76442f7c01e	Annotation		Region*	Root object (Image)	Geometry	17081.1	10228.2	15804470.1	1007423.1	2593634.75
+DRV_26-7_CORAZÓN_TM_809 CRE.ndpi	03d6b15d-cfb0-47f5-8763-b302702cd0b5	Annotation		Region*	Root object (Image)	Geometry	25791.6	5635.7	16048902.8	488978.2	3176416.5
+DRV_26-7_CORAZÓN_TM_809 CRE.ndpi	4fa080ef-f7e0-4d78-bc1f-6bfd208157bf	Annotation		Region*	Root object (Image)	Geometry	25684.8	11744.9	17200643.8	462459.7	3431216.75
+DRV_26-7_CORAZÓN_TM_810 WT.ndpi	01558d85-e863-4fc1-b6c2-d08e52df47d5	Annotation		Region*	Root object (Image)	Geometry	21248	3963.2	13592195.2	594970.6	2243833.5
+DRV_26-7_CORAZÓN_TM_810 WT.ndpi	6dc5ffba-dc42-40ba-877a-f7a858a8e918	Annotation		Region*	Root object (Image)	Geometry	21375.3	11177.8	14262869.7	677652.7	2365156.5
+DRV_26-7_CORAZÓN_TM_811 WT.ndpi	303ad0c8-8463-4a4f-a57e-da66f59afba5	Annotation		Region*	Root object (Image)	Geometry	18115.1	3452.6	13376931.4	494881.4	1802064.875
+DRV_26-7_CORAZÓN_TM_811 WT.ndpi	916e8eb4-2502-4588-b8e8-ec9810196c4e	Annotation		Region*	Root object (Image)	Geometry	19182.3	8988.9	13721109.4	468412.2	2293121.5
